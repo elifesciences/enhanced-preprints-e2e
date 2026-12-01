@@ -178,7 +178,7 @@ services:
       - 3005:3000
 
   worker: &worker-config
-    image: ghcr.io/elifesciences/enhanced-preprints-import-worker:master-7bb1bc6b-20261130.2153
+    image: ghcr.io/elifesciences/enhanced-preprints-import-worker:master-24c81754-20261201.1021
     depends_on:
       loadbucket:
         condition: service_completed_successfully
