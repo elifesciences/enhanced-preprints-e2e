@@ -19,8 +19,8 @@ __metadata:
   linkType: hard
 
 "@aws-sdk/client-s3@npm:^3.310.0":
-  version: 3.1182.0
-  resolution: "@aws-sdk/client-s3@npm:3.1182.0"
+  version: 3.1183.0
+  resolution: "@aws-sdk/client-s3@npm:3.1183.0"
   dependencies:
     "@aws-sdk/checksums": "npm:^3.1002.7"
     "@aws-sdk/core": "npm:^3.981.2"
@@ -33,7 +33,7 @@ __metadata:
     "@smithy/node-http-handler": "npm:^4.14.2"
     "@smithy/types": "npm:^4.20.0"
     tslib: "npm:^2.6.2"
-  checksum: 10c0/8ac711648986df21fdb046c30f521776c553c8a6f80b3098d38f6c9a7e354676fc9a55a8f38df5f56cb42d8fe6bf992a7a4c8d868544174cebb2eb635e898866
+  checksum: 10c0/e6203ac60291d4951588a238390f904239c15eeffa3d5a5ac74b2add07eb31cc823b80198aff9064a187fe139314a46d7a648e47a38acfe4f73c89cfb5300a57
   languageName: node
   linkType: hard
 
