@@ -135,7 +135,7 @@ services:
       - 3000:3000
 
   client:
-    image: ghcr.io/elifesciences/enhanced-preprints-client:master-2558b81a-20261230.0556
+    image: ghcr.io/elifesciences/enhanced-preprints-client:master-7405e318-20261230.1826
     healthcheck:
       test: sh -c 'apk add curl; curl -X POST http://client:3000/'
       interval: 10s
